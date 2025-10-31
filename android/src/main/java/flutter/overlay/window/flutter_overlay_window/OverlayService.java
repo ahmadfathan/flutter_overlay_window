@@ -405,6 +405,7 @@ public class OverlayService extends Service implements View.OnTouchListener {
                     if (windowManager != null) {
                         windowManager.updateViewLayout(flutterView, params);
                     }
+                    Log.d("OverLay", "Dragging to x: " + xx + ", y: " + yy);
                     dragging = true;
                     break;
                 case MotionEvent.ACTION_UP:
